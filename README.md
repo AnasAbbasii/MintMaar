@@ -111,8 +111,7 @@ MintMaar/
 │   ├── Animation.h / .cpp     # Proportional vehicle movement animation
 │   ├── FileManager.h / .cpp   # Persistent load/save file handling
 │   ├── Settings.h / .cpp      # 2D map, road editor & About screen
-│   ├── UI.h / .cpp            # Console colours, borders & Menu class
-│   └── chato.cpp              # UI design reference (not compiled)
+│   └── UI.h / .cpp            # Console colours, borders & Menu class
 ├── data/
 │   ├── airport_network.txt    # Saved locations & road weights
 │   └── emergency_location.txt # Last saved emergency unit location
