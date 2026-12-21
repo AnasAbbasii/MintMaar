@@ -1,0 +1,6 @@
+# PDFs
+*.pdf
+
+# Agent skills and lock file
+.agents/
+skills-lock.json
